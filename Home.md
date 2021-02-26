@@ -11,4 +11,4 @@ Welcome to the Nidoqueue wiki!
 * ## Search, Stats, Graphs Story Board
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Search_Stats_Graphs_Storyboard.png)
 
-#UML Diagram
+# UML Diagram
