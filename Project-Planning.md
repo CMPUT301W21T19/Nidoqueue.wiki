@@ -1,5 +1,3 @@
-Welcome to the Nidoqueue wiki!
-
 # User Interface Mockup
 [User Interface Mockup](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/User%20Interface%20Mockup.pdf)
 
@@ -12,3 +10,4 @@ Welcome to the Nidoqueue wiki!
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Search_Stats_Graphs_Storyboard.png)
 
 # UML Diagram
+![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Proj2UML.PNG)
