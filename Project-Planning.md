@@ -9,7 +9,7 @@ Open Images in New Tab to view in higher resolution
 # Story Board
 * ## Main Page
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Main_Page_StoryBoard.png)
-* ## Experiment, Trial, View
+* ## Experiment & Trial View
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Experiment_Trial_Views_StoryBoard.png)
 * ## QR Code Trials
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/QR_Code_Trials_StoryBoard.png)
