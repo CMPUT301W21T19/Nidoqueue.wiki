@@ -1,8 +1,7 @@
 Welcome to the Nidoqueue wiki!
 
 # User Interface Mockup
-![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/User%20Interface%20Mockup.pdf)
-[Project Presentation](User%20Interface%20Mockup.pdf "Project Presentation PDF")
+[User Interface Mockup](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/User%20Interface%20Mockup.pdf)
 
 # Story Board
 * ## Experiment, Trial, View Story Board
@@ -11,3 +10,5 @@ Welcome to the Nidoqueue wiki!
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Q%26A_StoryBoard.png)
 * ## Search, Stats, Graphs Story Board
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Search_Stats_Graphs_Storyboard.png)
+
+#UML Diagram
