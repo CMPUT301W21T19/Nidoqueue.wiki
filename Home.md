@@ -1,6 +1,6 @@
 Welcome to the Nidoqueue wiki!
 
-#User Interface Mockup
+# User Interface Mockup
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/User%20Interface%20Mockup.pdf)
 
 # Story Board
