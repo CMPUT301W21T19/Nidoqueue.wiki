@@ -2,6 +2,7 @@ Welcome to the Nidoqueue wiki!
 
 # User Interface Mockup
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/User%20Interface%20Mockup.pdf)
+[Project Presentation](User%20Interface%20Mockup.pdf "Project Presentation PDF")
 
 # Story Board
 * ## Experiment, Trial, View Story Board
