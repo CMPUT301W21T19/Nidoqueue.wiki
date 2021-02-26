@@ -1,5 +1,8 @@
 Open Images in New Tab to view in higher resolution
 
+# Product Backlog
+[Product Backlog](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Product%20Backlog.pdf)
+
 # User Interface Mockup
 [User Interface Mockup](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/User%20Interface%20Mockup.pdf)
 
