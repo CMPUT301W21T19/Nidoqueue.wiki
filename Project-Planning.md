@@ -17,7 +17,7 @@ Open Images in New Tab to view in higher resolution
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Q%26A_StoryBoard.png)
 * ## Search, Stats, Graphs
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Search_Stats_Graphs_Storyboard.png)
-* ## Experiment Creation
+* ## Owner's View
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/Owner_Views_StoryBoard.png)
 
 # UML Diagram
