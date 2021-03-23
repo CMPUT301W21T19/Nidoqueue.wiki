@@ -1,5 +1,8 @@
 Open Images in New Tab to view in higher resolution
 
+# Scrum Notes
+[Product Backlog](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%203/Scrum%20Meeting%20Notes.pdf)
+
 # Product Backlog
 [Product Backlog](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%203/Product%20Backlog/Product%20Backlog.pdf)
 
