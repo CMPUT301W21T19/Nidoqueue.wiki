@@ -3,7 +3,7 @@ Final Revisions for all documentation.
 Open Images in New Tab to view in higher resolution
 
 # Demo Video
-[Demo Video](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/Scrum%20Meeting%20Notes%20April.pdf)
+[Demo Video](https://github.com/CMPUT301W21T19/Nidoqueue/tree/main/doc/Part%204/Video)
 
 # Scrum Notes
 [Scrum Notes](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/Scrum%20Meeting%20Notes%20Final.pdf)
