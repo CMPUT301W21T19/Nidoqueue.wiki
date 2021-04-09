@@ -29,4 +29,4 @@ Open Images in New Tab to view in higher resolution
 ![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/Storyboards/Owner_Views_StoryBoard.png)
 
 # UML Diagram
-![](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/UML/Project%20UML.pdf)
+![UML](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/UML/Project%20UML.pdf)
