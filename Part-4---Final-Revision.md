@@ -12,7 +12,7 @@ Open Images in New Tab to view in higher resolution
 [Product Backlog](https://github.com/CMPUT301W21T19/Nidoqueue/projects/1)
 
 # User Interface Mockup
-[User Interface Mockup](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/UI%20Mockup/User%20Interface%20Mockup.pdf)
+[User Interface Mockup](https://github.com/CMPUT301W21T19/Nidoqueue/blob/main/doc/Part%204/UI%20Mockup/User%20Interface%20Mockup%20-%20Final.pdf)
 
 # Story Board
 * ## Main Page
